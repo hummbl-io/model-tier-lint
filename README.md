@@ -13,6 +13,10 @@ tier catalog, not a specific vendor's routing table.
 python -m model_tier_lint lint catalog.json
 ```
 
+## Security
+
+[Report security issues privately](SECURITY.md) using a synthetic catalog.
+
 ## License
 
 MIT.
